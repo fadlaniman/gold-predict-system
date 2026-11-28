@@ -1,5 +1,9 @@
 ## Preview
-<img width="1920" height="2390" alt="sistem" src="https://github.com/user-attachments/assets/a1a72b73-563b-48bc-ac11-e9cf57579f51" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a1a72b73-563b-48bc-ac11-e9cf57579f51" alt="Arsitektur sistem" width="700">
+</p>
+
+</details>
 
 ## Dataset
 | No   | Periode    | Inflasi (%) | Suku Bunga (%) | Kurs (IDR/USD) | Minyak (USD/barel) | Emas (IDR/gram) |
