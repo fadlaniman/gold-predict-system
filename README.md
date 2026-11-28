@@ -14,6 +14,8 @@
 | 1003 | 29/09/2025 | 2,65        | 4,75           | 16680          | 66,81              | 2137000         |
 | 1004 | 30/09/2025 | 2,65        | 4,75           | 16692          | 66,81              | 2146000         |
 
+*Source: [Sharia Coin](https://shariacoin.co.id) | [Bank Indonesia](https://www.bi.go.id) | [Ditjen Migas ESDM](https://migas.esdm.go.id)*
+
 ## Result
 | Data     | MAE        | MAPE (%) |
 |:---------|-----------:|---------:|
