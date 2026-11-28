@@ -21,10 +21,28 @@
 *Source: [Sharia Coin](https://shariacoin.co.id) | [Bank Indonesia](https://www.bi.go.id) | [Ditjen Migas ESDM](https://migas.esdm.go.id)*
 
 ## Result
-| Data     | MAE        | MAPE (%) |
-|:---------|-----------:|---------:|
-| Training | 7944,0218  | 0,7162   |
-| Testing  | 15205,8567 | 0,8768   |
+<table>
+<tr>
+<td valign="top" width="30%">
+
+| Parameter      | Nilai |
+|:---------------|------:|
+| Unit           | 100   |
+| *Epoch*        | 100   |
+| *Batch size*   | 64    |
+
+</td>
+<td width="5%"></td>
+<td valign="top" width="65%">
+
+| Data       | MAE        | MAPE (%) |
+|:-----------|-----------:|---------:|
+| *Training* | 7944,0218  | 0,7162   |
+| *Testing*  | 15205,8567 | 0,8768   |
+
+</td>
+</tr>
+</table>
 
 ## Installation
 #### 1. Build Docker Image
