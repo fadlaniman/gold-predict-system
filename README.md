@@ -1,6 +1,6 @@
 ## Preview
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a1a72b73-563b-48bc-ac11-e9cf57579f51" alt="Arsitektur sistem" width="700">
+  <img width="1920" height="1551" alt="dashboard" src="https://github.com/user-attachments/assets/aa89188a-e84d-4416-8aeb-fb33d501930e" />
 </p>
 
 </details>
