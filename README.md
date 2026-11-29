@@ -68,11 +68,19 @@
 </p>
 
 ## Installation
-#### 1. Build Docker Image
+##### 1. Clone Repository
+```bash
+git clone https://github.com/fadlaniman/gold-predict-system.git
+```
+##### 2. Build Docker Image
 ```bash
 docker build -t gold-predict-system .
 ```
-#### 2. Running Application
+##### 3. Running Application
 ```bash
 docker run -p 5000:5000 --name gold-predict-container gold-predict-system
+```
+##### 4. Access the Application
+```bash
+Open your browser and go to `http://localhost:5000`.
 ```
