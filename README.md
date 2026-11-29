@@ -20,6 +20,16 @@
 
 *Source: [Sharia Coin](https://shariacoin.co.id) | [Bank Indonesia](https://www.bi.go.id) | [Ditjen Migas ESDM](https://migas.esdm.go.id)*
 
+## Method
+***Long Short-Term Memory (LSTM)*** is a type of ***Recurrent Neural Network (RNN)*** architecture designed to process sequential data, such as time series, while retaining relevant information over long periods. It uses a memory cell controlled by gates (forget, input, and output) that regulate what information is kept, added, or passed on, which helps reduce the vanishing gradient problem found in standard *RNN*s. 
+
+*LSTM* addresses this with a memory cell regulated by three gates:
+- **Forget gate**: decides which past information to discard.
+- **Input gate**: decides which new information to store in the cell.
+- **Output gate**: decides which part of the memory is passed on as output.
+
+*Source: [Wikipedia](https://en.wikipedia.org/wiki/Long_short-term_memory)*
+
 ## Result
 <table>
 <tr>
